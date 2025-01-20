@@ -17,7 +17,9 @@ Este tipo de error se presenta cuando no se ejecuta de manera correcta una prueb
 
 ## Errores detectados por un compilador:
 Estos suelen ser mas sencillos en comparacion a los errores humanos, ya que son fácilmente detectables por los compiladores modernos, ya que estos indican el error y donde se encuentran. Un ejemplo de un error que nos indica un compilador es el siguiente:
+
 **Impossible assign value in variable conta1**
+
 Para poder familiarizarse con este tipo de error, se depende enteramente de la cantidad de programas y tiempo que invirtamos en usar un determino lenguaje e ir entendiendo sus respectivos errores.
 Un compilador es capaz de detectar dos tipos de errores:
 
