@@ -15,3 +15,14 @@ Son los errores que se presentan cuando no se ha comprobado correctamente la efe
 ### Errores de procedimiento:
 Este tipo de error se presenta cuando no se ejecuta de manera correcta una prueba de escritorio. Por eso es fundamental no solo hacer una prueba de escritorio, si no que hacerla bien. Este no es un factor fácil de detectar ya que es difícil tener con certeza si la prueba de escritorio fue ejecutada de manera correcta.
 
+## Errores detectados por un compilador:
+Estos suelen ser mas sencillos en comparacion a los errores humanos, ya que son fácilmente detectables por los compiladores modernos, ya que estos indican el error y donde se encuentran. Un ejemplo de un error que nos indica un compilador es el siguiente:
+**Impossible assign value in variable conta1**
+Para poder familiarizarse con este tipo de error, se depende enteramente de la cantidad de programas y tiempo que invirtamos en usar un determino lenguaje e ir entendiendo sus respectivos errores.
+Un compilador es capaz de detectar dos tipos de errores:
+
+### Errores de sintaxis:
+Se presentan al momento de transcribir un programa. Entre estos errores se encuentran cosas que parecen minúsculas pero que resultan muy significativas, como por ejemplo la falta de un paréntesis o la declaración errónea de una variable. Estos errores impiden ejecutar un programa, y el compilador indica la ubicacion donde se encuentra el problema.
+
+### Errores de precaución:
+Son recomendaciones que nos presenta el compilador para un correcto funcionamiento del programa. Este tipo de errores no impiden que el programa se ejecute, pero si afectan a los resultados que se esperan del programa.
