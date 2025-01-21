@@ -28,3 +28,7 @@ Se presentan al momento de transcribir un programa. Entre estos errores se encue
 
 ### Errores de precaución:
 Son recomendaciones que nos presenta el compilador para un correcto funcionamiento del programa. Este tipo de errores no impiden que el programa se ejecute, pero si afectan a los resultados que se esperan del programa.
+
+### CUADRO SINOPTICO
+![Sin título](https://github.com/user-attachments/assets/9f0726fd-8585-46b6-a75e-59f0d32314d8)
+
